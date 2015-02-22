@@ -18,7 +18,7 @@
 
 * ### Display layer data in a way that's appropriate for the zoom level.  Hide and display geographic details as appropriate.
 
-* ### Link your legend to your data (for example, via interactive mouseover, clickable popup, etc).  Use good symbology to make your legend as unnecessary as possible.
+* ### Link your legend to your data to make associations more apparent to users (for example, via interactive mouseover, clickable popup, etc).  Then, use good symbology to make your legend as unnecessary as possible.
 
 * ### Make legend clearly visible & expanded by default.
 
