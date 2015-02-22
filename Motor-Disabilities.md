@@ -1,0 +1,1 @@
+Including arthritis, fibromyalgia, etc.
