@@ -6,7 +6,7 @@
 
 * ### Consider diverse users (including visually impaired users, users with cognitive disabilities, users with physical or motor limitations, users with different spatial perceptions, etc.).  For more information and resources for serving diverse users, visit the separate links along the side of this page.
 
-* ### Offer both route and map options. Remember that people have different ways of orienting themselves and absorbing geographic information.
+* ### Offer both "route" and "map" options. Remember that people have different ways of orienting themselves and absorbing geographic information.
 
 * ### Don’t have the map be your only format for data display. Supplement with a table or list.
 
