@@ -1,1 +1,1 @@
-Blah
+One important thing for map makers and geographers to be aware of is the fact that not all users perceive space and spatial concepts in the same way.  (This can sometimes be hard for geographers to remember, since a lot of us are excited about the more "traditional" styles of maps that focus on.  but not all of these maps are equally accessible to users with different spatial perception.)
