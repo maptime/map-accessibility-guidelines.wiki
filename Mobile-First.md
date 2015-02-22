@@ -1,5 +1,6 @@
 Don't assume all users have access to desktop or laptop computers.  A lot of your users will have phones or other mobile devices as their primary means of accessing the Internet.  Keep them in mind when building accessible maps!
 
+## Resources
 * Accessibility in iOS overview	https://developer.apple.com/technologies/ios/accessibility.html
 * iOS Accessibility Guidelines	https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/iPhoneAccessibility/Introduction/Introduction.html
 * Accessibility in Android	https://developer.android.com/guide/topics/ui/accessibility/index.html
