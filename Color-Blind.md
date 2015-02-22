@@ -1,6 +1,6 @@
 About 5% of people, and 10% of all men are partially color blind. Red-Green color blind is the most common. Due to their color blindness, they will often confuse certain colors if they are together, especially if the are in the red or green color schemes. 
 
-**Resources:**
+## Resources
 * http://www.color-blindness.com/coblis-color-blindness-simulator/
 * http://www.vischeck.com/
 * http://colorbrewer2.org/
