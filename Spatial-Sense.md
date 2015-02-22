@@ -1,4 +1,4 @@
-One important thing for map makers and geographers to be aware of is the fact that different users perceive space and spatial concepts very different ways.  (This can sometimes be hard for geographers to remember, since a lot of us are excited about and have strong understanding of the more "traditional" styles of maps that are common in our discipline and coursework.)  
+One important thing for map makers and geographers to be aware of is the fact that different users perceive space and spatial concepts in very different ways.  (This can sometimes be hard for mappers and geographers to remember, since a lot of us are excited about and have strong understanding of the more "traditional" styles of maps that are common in our discipline and coursework.)  
 
 But not all maps are equally accessible to users with different spatial perception!  In particular, users may vary in their preference for "route"-style displays vs. "map"-style displays:
 
