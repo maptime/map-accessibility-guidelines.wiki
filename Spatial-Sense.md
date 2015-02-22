@@ -7,6 +7,8 @@ But not all maps are equally accessible to users with different spatial percepti
 
 ~ Thinus-Blanc & Gaunet (1997). _Representation of Space in Blind Persons: Vision as a Spatial Sense?_
 
+Allowing your users to engage with your map content in both a "route" format and a "map" format, where possible, will make your maps more accessible to users with different spatial perceptions and preferences!
+
 ## Resources
 
 * Representation of Space in Blind Persons	http://147.94.113.25/gsite/Local/lpc/dir/gaunet/articles/Representation%20of%20Space%20in%20Blind%20Persons.pdf
