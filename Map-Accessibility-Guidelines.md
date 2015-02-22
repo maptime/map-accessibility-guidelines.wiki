@@ -4,7 +4,7 @@
 
 * ### Accessible first! Consider accessibility from the beginning—don’t hack it on at the end.
 
-* ### Consider diverse users (including visually impaired users, second language learners, users with cognitive disabilities, users with physical or motor limitations, etc.).  For more information and resources for serving diverse users, visit this page.
+* ### Consider diverse users (including visually impaired users, second language learners, users with cognitive disabilities, users with physical or motor limitations, etc.).  For more information and resources for serving diverse users, visit the separate links along the side of this page.
 
 * ### Offer both route and map options. Remember that people have different ways of orienting themselves and absorbing geographic information.
 
