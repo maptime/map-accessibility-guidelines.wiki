@@ -10,7 +10,7 @@
 
 * ### Don’t have the map be your only format for data display. Supplement with a table or list.
 
-* ### Use simple, high-contrast color schemes. Don’t use color alone to convey information (consider patterns, line widths, etc.). Red + green = BAD!
+* ### Use simple, high-contrast color schemes. Don’t use color alone to convey information--consider patterns, line widths, etc. And remember: red + green = BAD!
 
 * ### Use smaller words and bigger text, and highly legible typefaces.
 
