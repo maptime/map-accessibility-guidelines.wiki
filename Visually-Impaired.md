@@ -1,3 +1,5 @@
+[![Screen Reader Demo YouTube video from Blind Inspirationcast](http://img.youtube.com/vi/2PMuBQ7LyOw/default.jpg)](http://www.youtube.com/watch?v=2PMuBQ7LyOw)
+
 [![How Blind People Use the iPad YouTube video](http://img.youtube.com/vi/W7lvQkT1U18/default.jpg)](http://www.youtube.com/watch?v=W7lvQkT1U18)
 
 ## Resources
