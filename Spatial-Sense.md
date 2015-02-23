@@ -4,9 +4,7 @@ But not all maps are equally accessible to users with different spatial percepti
 
 > _Routes_ comprise sequences of instructions that specify changes of direction while one is traveling. Routes are organized on the basis of the _body referent_ (i.e. an egocentric frame of reference). They are characterized by serial aspects rather than spatial ones.
 
-> Conversely, _maps_ imply the encoding of direction and distance relationships between places, whatever the path that links them and regardless of the person's position or direction of approach. They are characterized by a high level of plasticity and rely on an allocentric (absolute) frame of reference.
-
-~ Thinus-Blanc & Gaunet (1997); _Representation of Space in Blind Persons: Vision as a Spatial Sense?_
+> Conversely, _maps_ imply the encoding of direction and distance relationships between places, whatever the path that links them and regardless of the person's position or direction of approach. They are characterized by a high level of plasticity and rely on an allocentric (absolute) frame of reference.   ~ Thinus-Blanc & Gaunet (1997); _Representation of Space in Blind Persons: Vision as a Spatial Sense?_
 
 Allowing your users to engage with your map content in both a "route" format and a "map" format, where possible, will make your maps more accessible to users with different spatial perceptions and preferences!
 
