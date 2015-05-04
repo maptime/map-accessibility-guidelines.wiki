@@ -2,7 +2,7 @@
 
 * ### Make accessibility a developer-side concern.
 
-* ### Accessible first! Consider accessibility from the beginning—don’t hack it on at the end.
+* ### Accessible first! Consider accessibility and usability as part of the same conversation, and start this conversation from the very beginning of a project—don’t hack it on at the end.
 
 * ### Consider diverse users (including visually impaired users, users with cognitive disabilities, users with physical or motor limitations, users with different spatial perceptions, etc.).  For more information and resources for serving diverse users, visit the separate links along the side of this page.
 
