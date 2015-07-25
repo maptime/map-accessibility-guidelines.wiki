@@ -1,5 +1,8 @@
 # Accessibility:
 - [This Blind Teenager Is On A Mission To Make Apps Accessible](http://www.fastcoexist.com/3048596/this-blind-teenager-is-on-a-mission-to-make-apps-accessible) (article)
+- [This Dyslexic-friendly Font Could Help The 1 in 5 People Living with the Condition]  (http://www.huffingtonpost.com/2014/11/12/dyslexic-friendly-font_n_6146006.html) (article)
+- [Typefaces for Dyslexia](http://www.dyslexic.com/fonts)
+- [WebAIM Cognitive Articles](http://webaim.org/articles/cognitive)
 
 # Cartography:
 - [National Park Service Accessibility](https://github.com/nationalparkservice/npmap.js/wiki/Accessibility) (GitHub Wiki)
