@@ -1,4 +1,5 @@
 # Accessibility:
+- [Auditory GIS](https://blogs.uoregon.edu/s3clab/projects/auditory-gis)
 - [Keyboard-Accessible Google Maps](https://dev.opera.com/articles/keyboard-accessible-google-maps)
 - [This Blind Teenager Is On A Mission To Make Apps Accessible](http://www.fastcoexist.com/3048596/this-blind-teenager-is-on-a-mission-to-make-apps-accessible) (article)
 - [This Dyslexic-friendly Font Could Help The 1 in 5 People Living with the Condition]  (http://www.huffingtonpost.com/2014/11/12/dyslexic-friendly-font_n_6146006.html) (article)
@@ -7,7 +8,10 @@
 - [WebAIM Motor Disabilities Articles](http://webaim.org/articles/motor/motordisabilities)
 
 # Cartography:
+- [Accessible Maps for the Visually Impaired](http://ceur-ws.org/Vol-792/Zeng.pdf)
 - [National Park Service Accessibility](https://github.com/nationalparkservice/npmap.js/wiki/Accessibility) (GitHub Wiki)
+- [Stamen Toner OpenStreetMap Basemap](http://maps.stamen.com/toner/#10/44.9939/-93.1778)
+- [Stamen Toner-Lite OpenStreetMap Basemap](http://maps.stamen.com/toner-lite/#10/44.9939/-93.1778)	
 - [Why Website Design Needs to Go Beyond Color](http://mashable.com/2014/04/22/web-designing-colorblindness) (Mashable article)
 
 # Browser Extensions:
