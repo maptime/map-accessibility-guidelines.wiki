@@ -4,6 +4,11 @@ There are lots of different cognitive disabilities that may affect your users' a
 
 In general, keeping your maps as simple and well-organized as possible will help your users with cognitive disabilities get the most out of your maps!
 
+# Visually Impaired
+[![Screen Reader Demo YouTube video from Blind Inspirationcast](http://img.youtube.com/vi/2PMuBQ7LyOw/default.jpg)](http://www.youtube.com/watch?v=2PMuBQ7LyOw)
+
+[![How Blind People Use the iPad YouTube video](http://img.youtube.com/vi/W7lvQkT1U18/default.jpg)](http://www.youtube.com/watch?v=W7lvQkT1U18)
+
 ## Color Blindness
 
 - About 5% of people, and 10% of all men are partially color blind. 
