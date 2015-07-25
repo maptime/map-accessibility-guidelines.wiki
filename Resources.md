@@ -20,10 +20,15 @@
 - WAVE Evaluation Tool ([Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh))
 
 # Color Blindness:
+- [Coblis: Color Blindness Simulator](http://www.color-blindness.com/coblis-color-blindness-simulator)
 - [Color Brewer](http://colorbrewer2.org) 
 - [Color Oracle](http://www.colororacle.org) (software download)
 - [Color Picker for Data](http://tristen.ca/hcl-picker)
 - [Color Blind Simulator](http://www.etre.com/tools/colourblindsimulator)
+- [ColourMap: Colour Blind Helper](http://www.visionaustralia.org/digital-access-colourmap)
+- [Palettes for Color Blindness](http://www.somersault1824.com/wp-content/uploads/2015/02/color-blindness-palette.png)
+- [Variantor Dichromatic Spectacles](http://www.crsltd.com/tools-for-vision-science/usability-universal-design/variantor-dichromatic-spectacles/nest/how-to-use-variantor)
+- [Vischek: Colorblind Vision Simulator](http://www.vischeck.com)
 
 # Color Contrast:
 - [Colorable](http://jxnblk.com/colorable)
