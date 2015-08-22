@@ -1,4 +1,15 @@
-# Accessibility:
+# Resources:  
+Links are organized alphabetically by the following categories:
+* [Accessibility](#accessibility)
+* [Browser Extentions](#browser-extensions)
+* [Cartography](#cartography)
+* [Color Blindness](#color-blindness)
+* [Color Contrast](#color-contrast)
+* [General Web](#general-web)
+* [Mobile](#mobile)
+
+## Accessibility:
+- [3 Lessons from Developers who have Embraced Assistive Technology](http://mashable.com/2015/07/26/developers-assistive-technology) (article)
 - [Auditory GIS](https://blogs.uoregon.edu/s3clab/projects/auditory-gis)
 - [Keyboard-Accessible Google Maps](https://dev.opera.com/articles/keyboard-accessible-google-maps)
 - [Representation of Space in Blind Persons] (http://147.94.113.25/gsite/Local/lpc/dir/gaunet/articles/Representation%20of%20Space%20in%20Blind%20Persons.pdf) (article)
@@ -8,23 +19,23 @@
 - [WebAIM Cognitive Disabilities Articles](http://webaim.org/articles/cognitive)
 - [WebAIM Motor Disabilities Articles](http://webaim.org/articles/motor/motordisabilities)
 
-# Cartography:
+## Browser Extensions:
+- Accessibility Developer Tools ([Chrome](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb))
+- ChromeVox ([Chrome](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn))
+- Color Contrast Analyzer ([Chrome](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll))
+- Color Enhancer ([Article](http://www.cio.com/article/2919589/chrome/this-chrome-extension-helps-color-blind-users-see-the-web.html), [Chrome](https://chrome.google.com/webstore/detail/color-enhancer/ipkjmjaledkapilfdigkgfmpekpfnkih))
+- ColorZilla (Firefox, [Chrome](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp))
+- NoCoffee ([Chrome](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl))  
+- WAVE Evaluation Tool ([Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh))  
+
+## Cartography:
 - [Accessible Maps for the Visually Impaired](http://ceur-ws.org/Vol-792/Zeng.pdf)
 - [National Park Service Accessibility](https://github.com/nationalparkservice/npmap.js/wiki/Accessibility) (GitHub Wiki)
 - [Stamen Toner OpenStreetMap Basemap](http://maps.stamen.com/toner/#10/44.9939/-93.1778)
 - [Stamen Toner-Lite OpenStreetMap Basemap](http://maps.stamen.com/toner-lite/#10/44.9939/-93.1778)	
 - [Why Website Design Needs to Go Beyond Color](http://mashable.com/2014/04/22/web-designing-colorblindness) (Mashable article)
 
-# Browser Extensions:
-- Accessibility Developer Tools ([Chrome](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb))
-- ChromeVox ([Chrome](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn))
-- Color Contrast Analyzer ([Chrome](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll))
-- Color Enhancer ([Article](http://www.cio.com/article/2919589/chrome/this-chrome-extension-helps-color-blind-users-see-the-web.html), [Chrome](https://chrome.google.com/webstore/detail/color-enhancer/ipkjmjaledkapilfdigkgfmpekpfnkih))
-- ColorZilla (Firefox, [Chrome](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp))
-- NoCoffee ([Chrome](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl))
-- WAVE Evaluation Tool ([Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh))
-
-# Color Blindness:
+## Color Blindness:
 - [Coblis: Color Blindness Simulator](http://www.color-blindness.com/coblis-color-blindness-simulator)
 - [Color Blind Simulator](http://www.etre.com/tools/colourblindsimulator)
 - [Color Brewer](http://colorbrewer2.org) 
@@ -33,15 +44,15 @@
 - [Color Scheme Designer](http://paletton.com)  
 - [ColourMap: Colour Blind Helper](http://www.visionaustralia.org/digital-access-colourmap)
 - [Palettes for Color Blindness](http://www.somersault1824.com/wp-content/uploads/2015/02/color-blindness-palette.png)
-- [This is what it’s like to be a color blind designer](http://qz.com/456665/this-is-what-its-like-to-be-a-color-blind-designer), article
+- [This is what it’s like to be a color blind designer](http://qz.com/456665/this-is-what-its-like-to-be-a-color-blind-designer) (article)
 - [Variantor Dichromatic Spectacles](http://www.crsltd.com/tools-for-vision-science/usability-universal-design/variantor-dichromatic-spectacles/nest/how-to-use-variantor)
 - [Vischek: Colorblind Vision Simulator](http://www.vischeck.com)
 
-# Color Contrast:
+## Color Contrast:
 - [Colorable](http://jxnblk.com/colorable)
 - [Tangaru Contrast-Finder](http://contrast-finder.tanaguru.com)
 
-# General Web:
+## General Web:
 - [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)
 - [Accessible Rich Internet Applications](http://www.w3.org/TR/wai-aria) (WAI-ARIA 1.0)
 - [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)
@@ -50,7 +61,7 @@
 - [WebAIM](http://webaim.org)
 - [Web Content Accessibility Guidelines](http://www.w3.org/TR/WCAG20) (WCAG 2.0)
 
-# Mobile:
+## Mobile:
 - [Accessibility in Android](https://developer.android.com/guide/topics/ui/accessibility/index.html)
 - [Accessibility in iOS overview](https://developer.apple.com/technologies/ios/accessibility.html)
 - [Adaptive Maps](http://bradfrost.com/blog/post/adaptive-maps)
