@@ -9,6 +9,7 @@ Links are organized alphabetically by the following categories:
 * [Mobile](#mobile)
 
 ## Accessibility:
+- [1 in 5 People have a Disability](https://www.census.gov/newsroom/releases/archives/miscellaneous/cb12-134.html) (article)
 - [3 Lessons from Developers who have Embraced Assistive Technology](http://mashable.com/2015/07/26/developers-assistive-technology) (article)
 - [Auditory GIS](https://blogs.uoregon.edu/s3clab/projects/auditory-gis)
 - [Keyboard-Accessible Google Maps](https://dev.opera.com/articles/keyboard-accessible-google-maps)
