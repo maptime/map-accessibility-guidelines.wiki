@@ -13,6 +13,7 @@ Links are organized alphabetically by the following categories:
 - [3 Lessons from Developers who have Embraced Assistive Technology](http://mashable.com/2015/07/26/developers-assistive-technology) (article)
 - [Auditory GIS](https://blogs.uoregon.edu/s3clab/projects/auditory-gis)
 - [Keyboard-Accessible Google Maps](https://dev.opera.com/articles/keyboard-accessible-google-maps)
+- [New Group Aims to Make Technology Inclusive for People with Disabilities](http://readwrite.com/2015/07/25/teaching-accessibility-disabilities-technology) (article)
 - [Representation of Space in Blind Persons] (http://147.94.113.25/gsite/Local/lpc/dir/gaunet/articles/Representation%20of%20Space%20in%20Blind%20Persons.pdf) (article)
 - [Teaching Accessibility](http://teachingaccessibility.com)
 - [This Blind Teenager Is On A Mission To Make Apps Accessible](http://www.fastcoexist.com/3048596/this-blind-teenager-is-on-a-mission-to-make-apps-accessible) (article)
