@@ -7,6 +7,7 @@ Links are organized alphabetically by the following categories:
 * [Color Contrast](#color-contrast)
 * [General Web](#general-web)
 * [Mobile](#mobile)
+* [Readability](#readability)
 
 ## Accessibility:
 - [1 in 5 People have a Disability](https://www.census.gov/newsroom/releases/archives/miscellaneous/cb12-134.html) (article)
@@ -78,3 +79,8 @@ Links are organized alphabetically by the following categories:
 - [Responsive Maps](http://trentwalton.com/2013/04/11/responsive-maps)
 - [VoiceOver for iOS overview](https://www.apple.com/accessibility/ios/voiceover)
 - [Windows App Accessibility Guidelines](https://msdn.microsoft.com/en-us/library/windows/apps/hh700407.aspx)
+
+## Readability:
+Ensure content is clearly shown and/or written and easy to read.
+- [Clear fonts](http://webaim.org/techniques/fonts), WebAIM resource
+- [Headings and Lists](http://webaim.org/techniques/semanticstructure), WebAIM resource
