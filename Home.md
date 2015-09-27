@@ -1,4 +1,4 @@
-# Map Accessibility Guidelines Wiki Site
+# Map Accessibility Guidelines
 
 ## Wiki Navigation
 * [Disability Types](/maptime/map-accessibility-guidelines/wiki/Disability-Types): A short comprehensive list of the main disability types that can affect web accessibility.  
