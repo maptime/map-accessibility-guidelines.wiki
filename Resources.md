@@ -2,7 +2,7 @@
 Links are organized alphabetically by the following categories:
 * [Accessibility](#accessibility)
 * [Browser Extentions](#browser-extensions)
-* [Cartography](#cartography)
+* [Cartography & Geography](#cartography)
 * [Color Blindness & Color Contrast](#color-blindness)
 * [General Web](#general-web)
 * [Mobile](#mobile)
@@ -31,12 +31,14 @@ Links are organized alphabetically by the following categories:
 - NoCoffee ([Chrome](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl))  
 - WAVE Evaluation Tool ([Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh))  
 
-## Cartography:
+## Cartography & Geography:
 - [Accessible Maps for the Visually Impaired](http://ceur-ws.org/Vol-792/Zeng.pdf)
 - [National Park Service Accessibility](https://github.com/nationalparkservice/npmap.js/wiki/Accessibility) (GitHub Wiki)
 - [Stamen Toner OpenStreetMap Basemap](http://maps.stamen.com/toner/#10/44.9939/-93.1778)
 - [Stamen Toner-Lite OpenStreetMap Basemap](http://maps.stamen.com/toner-lite/#10/44.9939/-93.1778)	
 - [Why Website Design Needs to Go Beyond Color](http://mashable.com/2014/04/22/web-designing-colorblindness) (Mashable article)
+- [The Cognition of Geographic Space](https://books.google.com/books?id=fxVtwdc-FC4C&dq=cartography%20design%20for%20spatial%20perception%20map%20reading%20differences&source=gbs_similarbooks) (book)
+- [Understanding and Representing Space](http://psycnet.apa.org/psycinfo/1995-97340-000#toc) (article)
 
 ## Color Blindness & Color Contrast:
 - [Coblis: Color Blindness Simulator](http://www.color-blindness.com/coblis-color-blindness-simulator)
@@ -57,8 +59,6 @@ Links are organized alphabetically by the following categories:
 - [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)
 - [Accessible Rich Internet Applications](http://www.w3.org/TR/wai-aria) (WAI-ARIA 1.0)
 - [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)
-- [The Cognition of Geographic Space](https://books.google.com/books?id=fxVtwdc-FC4C&dq=cartography%20design%20for%20spatial%20perception%20map%20reading%20differences&source=gbs_similarbooks) (book)
-- [Understanding and Representing Space](http://psycnet.apa.org/psycinfo/1995-97340-000#toc) (article)
 - [U.S. Web Design Standards](https://github.com/18F/web-design-standards) (GitHub repo)
 - [WebAIM](http://webaim.org)
 - [Web Content Accessibility Guidelines](http://www.w3.org/TR/WCAG20) (WCAG 2.0)
