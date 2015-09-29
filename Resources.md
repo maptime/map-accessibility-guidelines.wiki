@@ -2,8 +2,8 @@
 Links are organized alphabetically by the following categories:
 * [Accessibility](#accessibility)
 * [Browser Extentions](#browser-extensions)
-* [Cartography & Geography](#cartography)
-* [Color Blindness & Color Contrast](#color-blindness)
+* [Cartography & Geography](#cartography-&-geography)
+* [Color Blindness & Color Contrast](#color-blindness-&-color-contrast)
 * [General Web](#general-web)
 * [Mobile](#mobile)
 * [Readability](#readability)
