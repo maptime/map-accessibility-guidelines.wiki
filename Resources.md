@@ -18,8 +18,6 @@ Links are organized alphabetically by the following categories:
 - [Teaching Accessibility](http://teachingaccessibility.com)
 - [Tenon.io](http://www.tenon.io)
 - [This Blind Teenager Is On A Mission To Make Apps Accessible](http://www.fastcoexist.com/3048596/this-blind-teenager-is-on-a-mission-to-make-apps-accessible) (article)
-- [This Dyslexic-friendly Font Could Help The 1 in 5 People Living with the Condition]  (http://www.huffingtonpost.com/2014/11/12/dyslexic-friendly-font_n_6146006.html) (article)
-- [Typefaces for Dyslexia](http://www.dyslexic.com/fonts)
 - [WebAIM Cognitive Disabilities Articles](http://webaim.org/articles/cognitive)
 - [WebAIM Motor Disabilities Articles](http://webaim.org/articles/motor/motordisabilities)
 - [A Web for Everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/) (book)
@@ -83,3 +81,5 @@ Links are organized alphabetically by the following categories:
 Ensure content is clearly shown and/or written and easy to read.
 - [Clear fonts](http://webaim.org/techniques/fonts), WebAIM resource
 - [Headings and Lists](http://webaim.org/techniques/semanticstructure), WebAIM resource
+- [This Dyslexic-friendly Font Could Help The 1 in 5 People Living with the Condition]  (http://www.huffingtonpost.com/2014/11/12/dyslexic-friendly-font_n_6146006.html) (article)
+- [Typefaces for Dyslexia](http://www.dyslexic.com/fonts)
