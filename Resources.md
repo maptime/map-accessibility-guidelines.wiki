@@ -83,3 +83,4 @@ Ensure content is clearly shown and/or written and easy to read.
 - [Headings and Lists](http://webaim.org/techniques/semanticstructure), WebAIM resource
 - [This Dyslexic-friendly Font Could Help The 1 in 5 People Living with the Condition]  (http://www.huffingtonpost.com/2014/11/12/dyslexic-friendly-font_n_6146006.html) (article)
 - [Typefaces for Dyslexia](http://www.dyslexic.com/fonts)
+- [A Typeface Designed to Help Dyslexics Read](http://www.slate.com/blogs/the_eye/2014/11/10/christian_boer_s_dyslexie_is_a_typeface_for_dyslexics.html) (article)
