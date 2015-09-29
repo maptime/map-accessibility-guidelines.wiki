@@ -63,6 +63,7 @@ Links are organized alphabetically by the following categories:
 - [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)
 - [The Cognition of Geographic Space](https://books.google.com/books?id=fxVtwdc-FC4C&dq=cartography%20design%20for%20spatial%20perception%20map%20reading%20differences&source=gbs_similarbooks) (book)
 - [Understanding and Representing Space](http://psycnet.apa.org/psycinfo/1995-97340-000#toc) (article)
+- [U.S. Web Design Standards](https://github.com/18F/web-design-standards)
 - [WebAIM](http://webaim.org)
 - [Web Content Accessibility Guidelines](http://www.w3.org/TR/WCAG20) (WCAG 2.0)
 
