@@ -47,13 +47,13 @@ Links are organized alphabetically by the following categories:
 - [Color Oracle](http://www.colororacle.org) (software download)
 - [Color Picker for Data](http://tristen.ca/hcl-picker)
 - [Color Scheme Designer](http://paletton.com)  
+- [Colorable](http://jxnblk.com/colorable)
 - [ColourMap: Colour Blind Helper](http://www.visionaustralia.org/digital-access-colourmap)
 - [Palettes for Color Blindness](http://www.somersault1824.com/wp-content/uploads/2015/02/color-blindness-palette.png)
+- [Tangaru Contrast-Finder](http://contrast-finder.tanaguru.com)
 - [This is what it’s like to be a color blind designer](http://qz.com/456665/this-is-what-its-like-to-be-a-color-blind-designer) (article)
 - [Variantor Dichromatic Spectacles](http://www.crsltd.com/tools-for-vision-science/usability-universal-design/variantor-dichromatic-spectacles/nest/how-to-use-variantor)
 - [Vischek: Colorblind Vision Simulator](http://www.vischeck.com)
-- [Colorable](http://jxnblk.com/colorable)
-- [Tangaru Contrast-Finder](http://contrast-finder.tanaguru.com)
 
 ## General Web:
 - [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)
