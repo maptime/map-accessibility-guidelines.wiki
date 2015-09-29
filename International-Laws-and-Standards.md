@@ -37,4 +37,4 @@
 - [Rehabilitation Act of 1973](#)
 	- [Section 504](http://www.dol.gov/oasam/regs/statutes/sec504.htm)
 	- [Section 508](http://www.section508.gov)  
-- U.S. Web Design Standards (https://github.com/18F/web-design-standards), GitHub repo
+- [U.S. Web Design Standards](https://github.com/18F/web-design-standards), GitHub repo
