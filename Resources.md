@@ -3,8 +3,7 @@ Links are organized alphabetically by the following categories:
 * [Accessibility](#accessibility)
 * [Browser Extentions](#browser-extensions)
 * [Cartography](#cartography)
-* [Color Blindness](#color-blindness)
-* [Color Contrast](#color-contrast)
+* [Color Blindness & Color Contrast](#color-blindness)
 * [General Web](#general-web)
 * [Mobile](#mobile)
 * [Readability](#readability)
@@ -23,6 +22,7 @@ Links are organized alphabetically by the following categories:
 - [Typefaces for Dyslexia](http://www.dyslexic.com/fonts)
 - [WebAIM Cognitive Disabilities Articles](http://webaim.org/articles/cognitive)
 - [WebAIM Motor Disabilities Articles](http://webaim.org/articles/motor/motordisabilities)
+- [A Web for Everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/) (book)
 
 ## Browser Extensions:
 - Accessibility Developer Tools ([Chrome](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb))
@@ -40,7 +40,7 @@ Links are organized alphabetically by the following categories:
 - [Stamen Toner-Lite OpenStreetMap Basemap](http://maps.stamen.com/toner-lite/#10/44.9939/-93.1778)	
 - [Why Website Design Needs to Go Beyond Color](http://mashable.com/2014/04/22/web-designing-colorblindness) (Mashable article)
 
-## Color Blindness:
+## Color Blindness & Color Contrast:
 - [Coblis: Color Blindness Simulator](http://www.color-blindness.com/coblis-color-blindness-simulator)
 - [Color Blind Simulator](http://www.etre.com/tools/colourblindsimulator)
 - [Color Brewer](http://colorbrewer2.org) 
@@ -52,8 +52,6 @@ Links are organized alphabetically by the following categories:
 - [This is what it’s like to be a color blind designer](http://qz.com/456665/this-is-what-its-like-to-be-a-color-blind-designer) (article)
 - [Variantor Dichromatic Spectacles](http://www.crsltd.com/tools-for-vision-science/usability-universal-design/variantor-dichromatic-spectacles/nest/how-to-use-variantor)
 - [Vischek: Colorblind Vision Simulator](http://www.vischeck.com)
-
-## Color Contrast:
 - [Colorable](http://jxnblk.com/colorable)
 - [Tangaru Contrast-Finder](http://contrast-finder.tanaguru.com)
 
