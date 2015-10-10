@@ -41,6 +41,7 @@ Links are organized alphabetically by the following categories:
 - [Understanding and Representing Space](http://psycnet.apa.org/psycinfo/1995-97340-000#toc) (article)
 
 ## Color Blindness & Color Contrast:
+- [A Guide to Color, UX, and Conversion Rates](http://www.usertesting.com/blog/2014/12/02/color-ux-conversion-rates) (article)
 - [Coblis: Color Blindness Simulator](http://www.color-blindness.com/coblis-color-blindness-simulator)
 - [Color Blind Simulator](http://www.etre.com/tools/colourblindsimulator)
 - [Color Brewer](http://colorbrewer2.org) 
