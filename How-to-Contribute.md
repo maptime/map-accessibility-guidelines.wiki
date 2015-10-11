@@ -1,6 +1,6 @@
 # Want to contribute to this project?
 
-Please [contact us](mailto:contact@opentwincities.org) or send us a pull request if you have something to share! 
+Please contact us on the Twitters, or send us a pull request if you have something to add/share! 
 
 If you'd like to be added as a contributor to this repository, [submit a issue](https://github.com/maptime/map-accessibility-guidelines/issues/new) to this repo with the subject ```Add me as a contributor```.  
 
