@@ -6,7 +6,7 @@
 * [Resources](/maptime/map-accessibility-guidelines/wiki/Resources): A comprehensive list of accessibility resources to help along your journey.
 
 ## Best Practices
-Check out our [Best practices](/maptime/map-accessibility-guidelines/tree/master/BestPractices.md) to learn more!
+Check out our [best practices](/maptime/map-accessibility-guidelines/tree/master/BestPractices.md) to learn more!
 
 ## Code Snippets
 Check out our [code snippets](/maptime/map-accessibility-guidelines/tree/master/code-snippets) to see a few accessibility tips and tricks.
