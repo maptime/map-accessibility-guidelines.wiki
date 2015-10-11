@@ -4,6 +4,8 @@ Please contact us on the Twitters, or send us a pull request if you have somethi
 
 If you'd like to be added as a contributor to this repository, [submit a issue](https://github.com/maptime/map-accessibility-guidelines/issues/new) to this repo with the subject ```Add me as a contributor```.  
 
-We're especially interested in gathering:  
-1. Code snippets, templates, and examples of accessible maps. 
+**We're especially interested in gathering:**
+
+1. Code snippets, templates, and examples of accessible maps.
+
 2. Guidelines, documentation, and broader discussion on map accessibility to the Wiki.
