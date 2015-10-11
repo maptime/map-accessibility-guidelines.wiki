@@ -1,4 +1,3 @@
-# Resources:  
 Links are organized alphabetically by the following categories:
 * [Accessibility](#accessibility)
 * [Browser Extentions](#browser-extensions)
