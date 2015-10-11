@@ -7,7 +7,7 @@ Links are organized alphabetically by the following categories:
 * [Mobile](#mobile)
 * [Readability](#readability)
 
-## Accessibility:
+## Accessibility
 - [1 in 5 People have a Disability](https://www.census.gov/newsroom/releases/archives/miscellaneous/cb12-134.html) (article)
 - [3 Lessons from Developers who have Embraced Assistive Technology](http://mashable.com/2015/07/26/developers-assistive-technology) (article)
 - [Auditory GIS](https://blogs.uoregon.edu/s3clab/projects/auditory-gis)
@@ -21,7 +21,7 @@ Links are organized alphabetically by the following categories:
 - [WebAIM Motor Disabilities Articles](http://webaim.org/articles/motor/motordisabilities)
 - [A Web for Everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/) (book)
 
-## Browser Extensions:
+## Browser Extensions
 - Accessibility Developer Tools ([Chrome](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb))
 - ChromeVox ([Chrome](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn))
 - Color Contrast Analyzer ([Chrome](https://chrome.google.com/webstore/detail/color-contrast-analyzer/dagdlcijhfbmgkjokkjicnnfimlebcll))
@@ -30,7 +30,7 @@ Links are organized alphabetically by the following categories:
 - NoCoffee ([Chrome](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl))  
 - WAVE Evaluation Tool ([Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh))  
 
-## Cartography & Geography:
+## Cartography & Geography
 - [Accessible Maps for the Visually Impaired](http://ceur-ws.org/Vol-792/Zeng.pdf)
 - [National Park Service Accessibility](https://github.com/nationalparkservice/npmap.js/wiki/Accessibility) (GitHub Wiki)
 - [Stamen Toner OpenStreetMap Basemap](http://maps.stamen.com/toner/#10/44.9939/-93.1778)
@@ -39,7 +39,7 @@ Links are organized alphabetically by the following categories:
 - [The Cognition of Geographic Space](https://books.google.com/books?id=fxVtwdc-FC4C&dq=cartography%20design%20for%20spatial%20perception%20map%20reading%20differences&source=gbs_similarbooks) (book)
 - [Understanding and Representing Space](http://psycnet.apa.org/psycinfo/1995-97340-000#toc) (article)
 
-## Color Blindness & Color Contrast:
+## Color Blindness & Color Contrast
 - [A Guide to Color, UX, and Conversion Rates](http://www.usertesting.com/blog/2014/12/02/color-ux-conversion-rates) (article)
 - [Coblis: Color Blindness Simulator](http://www.color-blindness.com/coblis-color-blindness-simulator)
 - [Color Blind Simulator](http://www.etre.com/tools/colourblindsimulator)
@@ -55,7 +55,7 @@ Links are organized alphabetically by the following categories:
 - [Variantor Dichromatic Spectacles](http://www.crsltd.com/tools-for-vision-science/usability-universal-design/variantor-dichromatic-spectacles/nest/how-to-use-variantor)
 - [Vischek: Colorblind Vision Simulator](http://www.vischeck.com)
 
-## General Web:
+## General Web
 - [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)
 - [Accessible Rich Internet Applications](http://www.w3.org/TR/wai-aria) (WAI-ARIA 1.0)
 - [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)
@@ -63,7 +63,7 @@ Links are organized alphabetically by the following categories:
 - [WebAIM](http://webaim.org)
 - [Web Content Accessibility Guidelines](http://www.w3.org/TR/WCAG20) (WCAG 2.0)
 
-## Mobile:
+## Mobile
 - [Accessibility in Android](https://developer.android.com/guide/topics/ui/accessibility/index.html)
 - [Accessibility in iOS overview](https://developer.apple.com/technologies/ios/accessibility.html)
 - [Adaptive Maps](http://bradfrost.com/blog/post/adaptive-maps)
@@ -77,7 +77,7 @@ Links are organized alphabetically by the following categories:
 - [VoiceOver for iOS overview](https://www.apple.com/accessibility/ios/voiceover)
 - [Windows App Accessibility Guidelines](https://msdn.microsoft.com/en-us/library/windows/apps/hh700407.aspx)
 
-## Readability:
+## Readability
 Ensure content is clearly shown and/or written and easy to read.
 - [Clear fonts](http://webaim.org/techniques/fonts), WebAIM resource
 - [Headings and Lists](http://webaim.org/techniques/semanticstructure), WebAIM resource
