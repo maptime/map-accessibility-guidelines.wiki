@@ -20,7 +20,7 @@ The inability to use a mouse, slow response time, limited fine motor control, Re
 
 Keep in mind that some users may have difficulty using a mouse, accessing interactive or dynamic JavaScript elements on a page, or clicking on small buttons and links.  Conditions such as severe arthritis or fibromyalgia may also limit users' ability to engage with tactile elements on mobile devices.
 
-[Keeping Web Accessibility in Mind video (motor)(http://img.youtube.com/vi/yx7hdQqf8lE/1.jpg)](http://www.youtube.com/watch?v=yx7hdQqf8lE#t=264)
+[![Keeping Web Accessibility in Mind video (motor)](http://img.youtube.com/vi/yx7hdQqf8lE/1.jpg)](http://www.youtube.com/watch?v=yx7hdQqf8lE#t=264)
 
 # 4. Cognitive: 
 **The largest disability group** which varies greatly and includes: learning disabilities, distractibility, and the inability to remember or focus on large amounts of information. Consistent and simple organization goes a long way with these audiences and focusing on the important content.
