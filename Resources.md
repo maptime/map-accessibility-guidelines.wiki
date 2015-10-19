@@ -13,6 +13,7 @@ Links are organized alphabetically by the following categories:
 - [Auditory GIS](https://blogs.uoregon.edu/s3clab/projects/auditory-gis)
 - [Keyboard-Accessible Google Maps](https://dev.opera.com/articles/keyboard-accessible-google-maps)
 - [New Group Aims to Make Technology Inclusive for People with Disabilities](http://readwrite.com/2015/07/25/teaching-accessibility-disabilities-technology) (article)
+- [PDF Accessibility](http://webaim.org/techniques/acrobat/acrobat), WebAIM resource
 - [Representation of Space in Blind Persons] (http://147.94.113.25/gsite/Local/lpc/dir/gaunet/articles/Representation%20of%20Space%20in%20Blind%20Persons.pdf) (article)
 - [Teaching Accessibility](http://teachingaccessibility.com)
 - [Tenon.io](http://www.tenon.io)
