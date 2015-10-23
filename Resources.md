@@ -7,7 +7,7 @@ Links are organized alphabetically by the following categories:
 * [Mobile](#mobile)
 * [Readability](#readability)
 
-## Accessibility
+## Accessibility ##
 - [1 in 5 People have a Disability](https://www.census.gov/newsroom/releases/archives/miscellaneous/cb12-134.html) (article)
 - [3 Lessons from Developers who have Embraced Assistive Technology](http://mashable.com/2015/07/26/developers-assistive-technology) (article)
 - [Auditory GIS](https://blogs.uoregon.edu/s3clab/projects/auditory-gis)
@@ -22,7 +22,7 @@ Links are organized alphabetically by the following categories:
 - [WebAIM Motor Disabilities Articles](http://webaim.org/articles/motor/motordisabilities)
 - [A Web for Everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/) (book)
 
-## Browser Extensions
+## Browser Extensions ##
 - Accessibility Developer Tools ([Chrome](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb))
 - ChromeVox ([Chrome](https://chrome.google.com/webstore/detail/chromevox/kgejglhpjiefppelpmljglcjbhoiplfn))
 - Colorblinding ([Chrome](https://chrome.google.com/webstore/detail/colorblinding/dgbgleaofjainknadoffbjkclicbbgaa))
@@ -32,7 +32,7 @@ Links are organized alphabetically by the following categories:
 - NoCoffee ([Chrome](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl))  
 - WAVE Evaluation Tool ([Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh))  
 
-## Cartography & Geography
+## Cartography & Geography ##
 - [Accessible Maps for the Visually Impaired](http://ceur-ws.org/Vol-792/Zeng.pdf)
 - [National Park Service Accessibility](https://github.com/nationalparkservice/npmap.js/wiki/Accessibility) (GitHub Wiki)
 - [Stamen Toner OpenStreetMap Basemap](http://maps.stamen.com/toner/#10/44.9939/-93.1778)
@@ -41,21 +41,36 @@ Links are organized alphabetically by the following categories:
 - [The Cognition of Geographic Space](https://books.google.com/books?id=fxVtwdc-FC4C&dq=cartography%20design%20for%20spatial%20perception%20map%20reading%20differences&source=gbs_similarbooks) (book)
 - [Understanding and Representing Space](http://psycnet.apa.org/psycinfo/1995-97340-000#toc) (article)
 
-## Color Blindness & Color Contrast
-- [A Guide to Color, UX, and Conversion Rates](http://www.usertesting.com/blog/2014/12/02/color-ux-conversion-rates) (article)
-- [Coblis: Color Blindness Simulator](http://www.color-blindness.com/coblis-color-blindness-simulator)
-- [Color Blind Simulator](http://www.etre.com/tools/colourblindsimulator)
+## Color Blindness & Color Contrast ##
+
+### General articles ###
+- [Designing maps for the color-vision impaired](http://colororacle.org/resources/2007_JennyKelso_DesigningMapsForTheColourVisionImpaired.pdf)
+- [Color Palettes for Color Blindness](http://mkweb.bcgsc.ca/colorblind/)
+- [A Guide to Color, UX, and Conversion Rates](http://www.usertesting.com/blog/2014/12/02/color-ux-conversion-rates)
+- [This is what it’s like to be a color blind designer](http://qz.com/456665/this-is-what-its-like-to-be-a-color-blind-designer)
+
+### Choosing Colors ###
 - [Color Brewer](http://colorbrewer2.org) 
-- [Color Oracle](http://www.colororacle.org) (software download)
 - [Color Picker for Data](http://tristen.ca/hcl-picker)
-- [Color Scheme Designer](http://paletton.com)  
-- [Colorable](http://jxnblk.com/colorable)
-- [ColourMap: Colour Blind Helper](http://www.visionaustralia.org/digital-access-colourmap)
 - [Palettes for Color Blindness](http://www.somersault1824.com/wp-content/uploads/2015/02/color-blindness-palette.png)
+- [Color Scheme Designer](http://paletton.com) (note Vision Simulation option in lower right)
+- [Colorhexa](http://www.colorhexa.com/) (note Blindness Simulator option)
+
+### Simulating Colorblindness ###
+- [Color Oracle](http://www.colororacle.org) (software download)
+- [ColorDoctor](https://web.archive.org/web/20061020072139/http://design.fujitsu.com/en/universal/assistance/colordoctor/download.html) (software download)
+- [Coblis: Color Blindness Simulator](http://www.color-blindness.com/coblis-color-blindness-simulator) (image upload)
+- [Etre Colour Blind Simulator](http://www.etre.com/tools/colourblindsimulator) (image upload)
+- [Vischek: Colorblind Vision Simulator](http://www.vischeck.com/vischeck/vischeckImage.php) (image upload)
+- [Variantor Dichromatic Spectacles](http://www.crsltd.com/tools-for-vision-science/usability-universal-design/variantor-dichromatic-spectacles/nest/how-to-use-variantor) (no really, glasses!)
+
+### Testing Contrast ###
+- [Colorable](http://jxnblk.com/colorable)
 - [Tangaru Contrast-Finder](http://contrast-finder.tanaguru.com)
-- [This is what it’s like to be a color blind designer](http://qz.com/456665/this-is-what-its-like-to-be-a-color-blind-designer) (article)
-- [Variantor Dichromatic Spectacles](http://www.crsltd.com/tools-for-vision-science/usability-universal-design/variantor-dichromatic-spectacles/nest/how-to-use-variantor)
-- [Vischek: Colorblind Vision Simulator](http://www.vischeck.com)
+
+### Help For Those With Colorblindness ###
+- [ColourMap: Colour Blind Helper](http://www.visionaustralia.org/digital-access-colourmap)
+- [Visolve Deflector](http://www.ryobi-sol.co.jp/visolve/en/)
 
 ## General Web
 - [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)
