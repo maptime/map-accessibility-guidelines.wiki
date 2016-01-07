@@ -52,6 +52,7 @@ Links are organized alphabetically by the following categories:
 ### Choosing Colors ###
 - [Color Brewer](http://colorbrewer2.org) 
 - [Color Picker for Data](http://tristen.ca/hcl-picker)
+- [Color Safe](http://colorsafe.co)
 - [Palettes for Color Blindness](http://www.somersault1824.com/wp-content/uploads/2015/02/color-blindness-palette.png)
 - [Color Scheme Designer](http://paletton.com) (note Vision Simulation option in lower right)
 - [Colorhexa](http://www.colorhexa.com/) (note Blindness Simulator option)
