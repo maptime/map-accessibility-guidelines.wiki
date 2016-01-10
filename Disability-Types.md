@@ -22,9 +22,15 @@ Keep in mind that some users may have difficulty using a mouse, accessing intera
 
 [![Keeping Web Accessibility in Mind video (motor)](http://img.youtube.com/vi/yx7hdQqf8lE/1.jpg)](http://www.youtube.com/watch?v=yx7hdQqf8lE#t=264)
 
-## Cognitive
-**The largest disability group** which varies greatly and includes: learning disabilities, distractibility, and the inability to remember or focus on large amounts of information. Consistent and simple organization goes a long way with these audiences and focusing on the important content.
+## Cognitive/Invisible
+**The largest disability group** which varies greatly and includes: learning disabilities, distractibility, and the inability to remember or focus on large amounts of information. Cognitive/invisible disabilities may be temporary or permanent, and may effect cognition, or someone's ability to process information, impacting their ability to access websites. There are lots of different cognitive disabilities that may affect your users' ability to effectively interact with your web maps.
 
-There are lots of different cognitive disabilities that may affect your users' ability to effectively interact with your web maps.  Users may encounter difficulties with memory, problem-solving, attention, verbal comprehension, math comprehension, visual and text comprehension, etc.  
+Consistent and simple organization, focused on important content, goes a long way with these audiences. Website designers and software engineers should keep in mind that people living with these types of disabilities may have different design needs than people who do not.  This means that people using your websites and software products may be experiencing challenges with:  
+* Visual Comprehension  
+* Reading/Linguistic/Verbal Comprehension  
+* Math Comprehension  
+* Attention  
+* Memory  
+* Problem-Solving  
 
-In general, keeping your maps as simple and well-organized as possible will help your users with cognitive disabilities get the most out of your maps!
+In general, keep your maps as simple and well-organized as possible will help your users with cognitive disabilities get the most out of your maps!
