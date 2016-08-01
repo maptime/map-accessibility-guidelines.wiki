@@ -75,12 +75,13 @@ Links are organized alphabetically by the following categories:
 - [Visolve Deflector](http://www.ryobi-sol.co.jp/visolve/en/)
 
 ## General Web
-- [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)
-- [Accessible Rich Internet Applications](http://www.w3.org/TR/wai-aria) (WAI-ARIA 1.0)
-- [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)
-- [U.S. Web Design Standards](https://github.com/18F/web-design-standards) (GitHub repo)
-- [WebAIM](http://webaim.org)
-- [Web Content Accessibility Guidelines](http://www.w3.org/TR/WCAG20) (WCAG 2.0)
+- [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)  
+- [Accessible Rich Internet Applications](http://www.w3.org/TR/wai-aria) (WAI-ARIA 1.0)  
+- [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)  
+- [Quick Reference: How to Meet WCAG 2.0](https://www.w3.org/WAI/WCAG20/quickref)  
+- [U.S. Web Design Standards](https://github.com/18F/web-design-standards) (GitHub repo)  
+- [WebAIM](http://webaim.org)  
+- [Web Content Accessibility Guidelines](http://www.w3.org/TR/WCAG20) (WCAG 2.0)  
 
 ## Mobile
 - [Accessibility in Android](https://developer.android.com/guide/topics/ui/accessibility/index.html)
