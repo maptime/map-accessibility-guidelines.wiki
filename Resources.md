@@ -107,4 +107,4 @@ Ensure content is clearly shown and/or written and easy to read.
 
 ## Standards  
 Standards created by agencies/organizations pertaining to cartography, and accessibility.  
-- Minnesota Department of Transportation's [Graphic Standards](http://www.dot.state.mn.us/mediaroom/graphicstandards/maps.html)
+- Minnesota Department of Transportation's [Project maps](http://www.dot.state.mn.us/mediaroom/maps.html)
