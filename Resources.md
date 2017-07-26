@@ -75,6 +75,7 @@ Links are organized alphabetically by the following categories:
 - [Visolve Deflector](http://www.ryobi-sol.co.jp/visolve/en/)
 
 ## General Web
+- [WCAG 2.0 AA – Top 5 Criteria to Consider as a Web Developer](https://blogs.esri.com/esri/arcgis/2015/10/30/wcag-top-5-criteria-to-consider-as-a-web-developer): Put together by Esri staff, _blog post_  
 - [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)  
 - [Accessible Rich Internet Applications](http://www.w3.org/TR/wai-aria) (WAI-ARIA 1.0)  
 - [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)  
