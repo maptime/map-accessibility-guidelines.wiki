@@ -56,7 +56,8 @@ Links are organized alphabetically by the following categories:
 - [Color Safe](http://colorsafe.co)
 - [Palettes for Color Blindness](http://www.somersault1824.com/wp-content/uploads/2015/02/color-blindness-palette.png)
 - [Color Scheme Designer](http://paletton.com) (note Vision Simulation option in lower right)
-- [Colorhexa](http://www.colorhexa.com/) (note Blindness Simulator option)
+- [Colorhexa](http://www.colorhexa.com/) (note Blindness Simulator option)  
+- [Panoply Color tables](https://www.giss.nasa.gov/tools/panoply/colorbars): Created by NASA's Goddard Institute for Space Studies  
 
 ### Simulating Colorblindness ###
 - [Color Oracle](http://www.colororacle.org) (software download)
