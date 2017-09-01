@@ -21,7 +21,8 @@ Links are organized alphabetically by the following categories:
 - [This Blind Teenager Is On A Mission To Make Apps Accessible](http://www.fastcoexist.com/3048596/this-blind-teenager-is-on-a-mission-to-make-apps-accessible) (article)
 - [WebAIM Cognitive Disabilities Articles](http://webaim.org/articles/cognitive)
 - [WebAIM Motor Disabilities Articles](http://webaim.org/articles/motor/motordisabilities)
-- [A Web for Everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/) (book)
+- [A Web for Everyone](http://rosenfeldmedia.com/books/a-web-for-everyone/) (book)  
+- [The Diagram Center's Specific Guidelines on Maps](http://diagramcenter.org/specific-guidelines-e-2.html)  
 
 ## Browser Extensions ##
 - Accessibility Developer Tools ([Chrome](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb))
