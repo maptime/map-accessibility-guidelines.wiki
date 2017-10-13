@@ -70,7 +70,8 @@ Links are organized alphabetically by the following categories:
 
 ### Testing Contrast ###
 - [Colorable](http://jxnblk.com/colorable)
-- [Tangaru Contrast-Finder](http://contrast-finder.tanaguru.com)
+- [Tangaru Contrast-Finder](http://contrast-finder.tanaguru.com)  
+- [Text on background image a11y checker](http://www.brandwood.com/a11y)  
 
 ### Help For Those With Colorblindness ###
 - [ColourMap: Colour Blind Helper](http://www.visionaustralia.org/digital-access-colourmap)
