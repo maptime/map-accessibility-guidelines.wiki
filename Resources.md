@@ -33,6 +33,8 @@ Links are organized alphabetically by the following categories:
 - ColorZilla (Firefox, [Chrome](https://chrome.google.com/webstore/detail/colorzilla/bhlhnicpbhignbdhedgjhgdocnmhomnp))
 - NoCoffee ([Chrome](https://chrome.google.com/webstore/detail/nocoffee/jjeeggmbnhckmgdhmgdckeigabjfbddl))  
 - WAVE Evaluation Tool ([Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh))  
+- WCAG Accessibility Audit Developer UI ([Chrome](https://chrome.google.com/webstore/detail/wcag-accessibility-audit/kpfleokokmllclahndmochhenmhncoej))  
+- WCAG Luminosity Contrast Ratio Analyzer ([Chrome](https://chrome.google.com/webstore/detail/wcag-luminosity-contrast/lllpnmpooomecmbmijbmbikaacgfdagi))  
 
 ## Cartography & Geography ##
 - [Accessible Maps for the Visually Impaired](http://ceur-ws.org/Vol-792/Zeng.pdf)
