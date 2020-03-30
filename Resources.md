@@ -83,11 +83,11 @@ Links are organized alphabetically by the following categories:
 - [WCAG 2.0 AA – Top 5 Criteria to Consider as a Web Developer](https://blogs.esri.com/esri/arcgis/2015/10/30/wcag-top-5-criteria-to-consider-as-a-web-developer): Put together by Esri staff, _blog post_  
 - [Accessibility in User-Centered Design Using Personas](http://www.uiaccess.com/accessucd/personas.html)  
 - [Accessible Rich Internet Applications](http://www.w3.org/TR/wai-aria) (WAI-ARIA 1.0)  
-- [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)  
-- [Quick Reference: How to Meet WCAG 2.0](https://www.w3.org/WAI/WCAG20/quickref)  
+- [Ignite Spatial NoCo 2: Don't Make Me Think](https://vimeo.com/15015261), Peter Batty (video)    
 - [U.S. Web Design Standards](https://github.com/18F/web-design-standards) (GitHub repo)  
 - [WebAIM](http://webaim.org)  
-- [Web Content Accessibility Guidelines](http://www.w3.org/TR/WCAG20) (WCAG 2.0)  
+- [Web Content Accessibility Guidelines](https://www.w3.org/TR/WCAG21/) (WCAG 2.1)
+- [Quick Reference: How to Meet WCAG 2.1](https://www.w3.org/WAI/WCAG21/quickref) 
 
 ## Mobile
 - [Accessibility in Android](https://developer.android.com/guide/topics/ui/accessibility/index.html)
