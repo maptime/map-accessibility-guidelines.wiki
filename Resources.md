@@ -15,7 +15,7 @@ Links are organized alphabetically by the following categories:
 - [Keyboard-Accessible Google Maps](https://dev.opera.com/articles/keyboard-accessible-google-maps)
 - [New Group Aims to Make Technology Inclusive for People with Disabilities](http://readwrite.com/2015/07/25/teaching-accessibility-disabilities-technology) (article)
 - [PDF Accessibility](http://webaim.org/techniques/acrobat/acrobat), WebAIM resource
-- [Representation of Space in Blind Persons] (http://147.94.113.25/gsite/Local/lpc/dir/gaunet/articles/Representation%20of%20Space%20in%20Blind%20Persons.pdf) (article)
+- [Representation of Space in Blind Persons](http://147.94.113.25/gsite/Local/lpc/dir/gaunet/articles/Representation%20of%20Space%20in%20Blind%20Persons.pdf) (article)
 - [Teaching Accessibility](http://teachingaccessibility.com)
 - [Tenon.io](http://www.tenon.io)
 - [This Blind Teenager Is On A Mission To Make Apps Accessible](http://www.fastcoexist.com/3048596/this-blind-teenager-is-on-a-mission-to-make-apps-accessible) (article)
@@ -107,7 +107,7 @@ Links are organized alphabetically by the following categories:
 Ensure content is clearly shown and/or written and easy to read.
 - [Clear fonts](http://webaim.org/techniques/fonts), WebAIM resource
 - [Headings and Lists](http://webaim.org/techniques/semanticstructure), WebAIM resource
-- [This Dyslexic-friendly Font Could Help The 1 in 5 People Living with the Condition]  (http://www.huffingtonpost.com/2014/11/12/dyslexic-friendly-font_n_6146006.html) (article)
+- [This Dyslexic-friendly Font Could Help The 1 in 5 People Living with the Condition](http://www.huffingtonpost.com/2014/11/12/dyslexic-friendly-font_n_6146006.html) (article)
 - [Typefaces for Dyslexia](http://www.dyslexic.com/fonts)
 - [A Typeface Designed to Help Dyslexics Read](http://www.slate.com/blogs/the_eye/2014/11/10/christian_boer_s_dyslexie_is_a_typeface_for_dyslexics.html) (article)
 
